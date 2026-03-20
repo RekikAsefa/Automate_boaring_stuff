@@ -1,0 +1,6 @@
+3.	venv/
+4.	.env/
+5.	__pycache__/
+6.	*.pyc
+7.	.vscode/
+8.	*.log
